@@ -44,6 +44,13 @@ section{padding:100px 0;background-color:rgba(255,250,243,.68)}.sectiontop{displ
 .site-watermark{position:fixed;left:20px;bottom:22px;z-index:90;pointer-events:none;padding:11px 16px;border:1px solid rgba(198,106,27,.4);border-radius:3px;background:rgba(255,250,243,.92);backdrop-filter:blur(10px);color:#713b1d;font:800 11px/1.2 var(--display);letter-spacing:.16em;text-transform:uppercase;box-shadow:0 6px 20px rgba(74,40,24,.12)}
 .site-watermark span{display:block;color:#c66a1b}.site-watermark .watermark-credit{font-size:12px;letter-spacing:.15em}.site-watermark .watermark-purchase{margin-top:5px;font-size:9px;letter-spacing:.11em;color:#713b1d}
 @media(max-width:600px){.site-watermark{left:10px;bottom:13px;padding:9px 12px;font-size:9px;letter-spacing:.12em}.site-watermark .watermark-credit{font-size:10px}.site-watermark .watermark-purchase{font-size:8px}}
+
+/* Floating admissions enquiry shortcut */
+.floating-enquire{position:fixed;right:22px;top:48%;z-index:95;display:inline-flex;align-items:center;gap:9px;padding:14px 19px;border:1px solid rgba(255,255,255,.55);border-radius:999px;background:linear-gradient(135deg,#e58a2b,#bd5b16);color:#fff;text-decoration:none;font:800 11px/1 var(--display);letter-spacing:.13em;box-shadow:0 12px 30px rgba(119,57,17,.28);transform:translateY(-50%);transition:transform .22s ease,box-shadow .22s ease,filter .22s ease}
+.floating-enquire:hover{transform:translateY(-53%);filter:brightness(1.08);box-shadow:0 16px 36px rgba(119,57,17,.38)}
+.floating-enquire .enquire-arrow{font-size:17px;line-height:0}
+@media(max-width:600px){.floating-enquire{right:10px;top:auto;bottom:82px;transform:none;padding:12px 14px;font-size:9px;gap:7px;letter-spacing:.1em}.floating-enquire:hover{transform:translateY(-2px)}}
+@media(prefers-reduced-motion:reduce){.floating-enquire{transition:none}}
 </style>
 </head>
 <body>
@@ -102,6 +109,7 @@ section{padding:100px 0;background-color:rgba(255,250,243,.68)}.sectiontop{displ
 <div class="map-card"><div><div class="map-kicker">VISIT OUR CAMPUS</div><strong>Find your way to Samarpan.</strong><p>Chinhat – Dewa Road, Lucknow, Uttar Pradesh</p><a href="https://www.google.com/maps/search/?api=1&query=Samarpan+Institute+of+Nursing+and+Paramedical+Sciences+Lucknow" target="_blank" rel="noopener"><span>⌖</span> GET DIRECTIONS <span>↗</span></a></div></div></div></section>
 </main>
 <footer class="footer"><div class="wrap"><span>© <span id="year"></span> <b>Samarpan Institute of Nursing & Paramedical Sciences</b></span><span>Academic information is subject to official institute confirmation.</span></div></footer>
+<a class="floating-enquire" href="#admissions" aria-label="Enquire now about admissions"><span>ENQUIRE NOW</span><span class="enquire-arrow" aria-hidden="true">↗</span></a>
 <div class="site-watermark" aria-label="This website is coded by Ayush. Purchase this website to remove watermark"><span class="watermark-credit">THIS WEBSITE IS CODED BY AYUSH</span><span class="watermark-purchase">PURCHASE THIS WEBSITE FOR REMOVING WATERMARK</span></div>
 <button id="backToTop" type="button" aria-label="Go to top" title="Go to top">↑</button>
 <script>
