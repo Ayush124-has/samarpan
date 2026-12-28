@@ -46,11 +46,11 @@ section{padding:100px 0;background-color:rgba(255,250,243,.68)}.sectiontop{displ
 @media(max-width:600px){.site-watermark{left:10px;bottom:13px;padding:9px 12px;font-size:9px;letter-spacing:.12em}.site-watermark .watermark-credit{font-size:10px}.site-watermark .watermark-purchase{font-size:8px}}
 
 /* Floating admissions enquiry shortcut */
-.floating-enquire{position:fixed;right:22px;top:48%;z-index:95;display:inline-flex;align-items:center;gap:9px;padding:14px 19px;border:1px solid rgba(255,255,255,.55);border-radius:999px;background:linear-gradient(135deg,#e58a2b,#bd5b16);color:#fff;text-decoration:none;font:800 11px/1 var(--display);letter-spacing:.13em;box-shadow:0 12px 30px rgba(119,57,17,.28);transform:translateY(-50%);transition:transform .22s ease,box-shadow .22s ease,filter .22s ease}
-.floating-enquire:hover{transform:translateY(-53%);filter:brightness(1.08);box-shadow:0 16px 36px rgba(119,57,17,.38)}
+.floating-enquire{position:fixed;right:22px;top:48%;z-index:95;display:inline-flex;align-items:center;gap:9px;padding:14px 19px;border:1px solid rgba(255,255,255,.55);border-radius:999px;background:linear-gradient(135deg,#e58a2b,#bd5b16);color:#fff;text-decoration:none;font:800 11px/1 var(--display);letter-spacing:.13em;box-shadow:0 12px 30px rgba(119,57,17,.28);transform:translateY(-50%);animation:enquireFloat 2.8s ease-in-out infinite;transition:box-shadow .22s ease,filter .22s ease}
+@keyframes enquireFloat{0%,100%{translate:0 0}50%{translate:0 -9px}}\n.floating-enquire:hover{animation-play-state:paused;translate:0 -3px;filter:brightness(1.08);box-shadow:0 16px 36px rgba(119,57,17,.38)}
 .floating-enquire .enquire-arrow{font-size:17px;line-height:0}
 @media(max-width:600px){.floating-enquire{right:10px;top:auto;bottom:82px;transform:none;padding:12px 14px;font-size:9px;gap:7px;letter-spacing:.1em}.floating-enquire:hover{transform:translateY(-2px)}}
-@media(prefers-reduced-motion:reduce){.floating-enquire{transition:none}}
+@media(prefers-reduced-motion:reduce){.floating-enquire{transition:none;animation:none}}
 </style>
 </head>
 <body>
