@@ -39,6 +39,11 @@ section{padding:100px 0;background-color:rgba(255,250,243,.68)}.sectiontop{displ
 @media(max-width:600px){#backToTop{right:16px;bottom:18px;width:46px;height:46px}}
 @media(prefers-reduced-motion:reduce){#backToTop{transition:none}}
 
+
+/* Subtle site-author watermark */
+.site-watermark{position:fixed;left:18px;bottom:20px;z-index:90;pointer-events:none;padding:9px 13px;border:1px solid rgba(198,106,27,.35);border-radius:3px;background:rgba(255,250,243,.88);backdrop-filter:blur(10px);color:#713b1d;font:800 9px/1.2 var(--display);letter-spacing:.16em;text-transform:uppercase;box-shadow:0 5px 18px rgba(74,40,24,.10)}
+.site-watermark span{color:#c66a1b}
+@media(max-width:600px){.site-watermark{left:10px;bottom:13px;padding:8px 10px;font-size:8px;letter-spacing:.12em}}
 </style>
 </head>
 <body>
@@ -97,6 +102,7 @@ section{padding:100px 0;background-color:rgba(255,250,243,.68)}.sectiontop{displ
 <div class="map-card"><div><div class="map-kicker">VISIT OUR CAMPUS</div><strong>Find your way to Samarpan.</strong><p>Chinhat – Dewa Road, Lucknow, Uttar Pradesh</p><a href="https://www.google.com/maps/search/?api=1&query=Samarpan+Institute+of+Nursing+and+Paramedical+Sciences+Lucknow" target="_blank" rel="noopener"><span>⌖</span> GET DIRECTIONS <span>↗</span></a></div></div></div></section>
 </main>
 <footer class="footer"><div class="wrap"><span>© <span id="year"></span> <b>Samarpan Institute of Nursing & Paramedical Sciences</b></span><span>Academic information is subject to official institute confirmation.</span></div></footer>
+<div class="site-watermark" aria-label="Website coded by Ayush">THIS WEBSITE CODED BY <span>AYUSH</span></div>
 <button id="backToTop" type="button" aria-label="Go to top" title="Go to top">↑</button>
 <script>
 const backToTop=document.getElementById("backToTop");
