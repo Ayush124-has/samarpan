@@ -58,9 +58,16 @@ section{padding:100px 0;background-color:rgba(255,250,243,.68)}.sectiontop{displ
 @keyframes gradeSweep{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
 @media(max-width:600px){.grade-badge{font-size:11px!important;padding:13px 17px!important;letter-spacing:.1em!important}.grade-badge:before{width:25px!important;height:25px!important}}
 @media(prefers-reduced-motion:reduce){.grade-badge{animation:none!important}}
+
+/* Subtle pointer-follow ambient light */
+.cursor-spotlight{position:fixed;left:0;top:0;width:340px;height:340px;border-radius:50%;pointer-events:none;z-index:4;opacity:0;transform:translate(-50%,-50%);background:radial-gradient(circle,rgba(229,164,82,.13) 0%,rgba(229,164,82,.055) 34%,transparent 70%);mix-blend-mode:screen;transition:opacity .25s ease;will-change:left,top}
+@media(hover:hover) and (pointer:fine){body.pointer-active .cursor-spotlight{opacity:1}}
+@media(hover:none),(prefers-reduced-motion:reduce){.cursor-spotlight{display:none}}
 </style>
 </head>
 <body>
+<div class="cursor-spotlight" id="cursorSpotlight" aria-hidden="true"></div>
+
 <div class="progress" id="progress"></div>
 <div class="announcement"><div class="wrap"><span>DR. R. S. DUBEY SAMARPAN INSTITUTE · LUCKNOW</span><span>Admissions & information: <a href="tel:+918604540111">+91 86045 40111</a></span></div></div>
 <header class="header" id="header"><div class="brandbar"><div class="wrap brandbar-inner"><a class="identity" href="#home" aria-label="Samarpan Institute home"><span class="identity-mark"><img src="assets/logo.webp" alt="Samarpan Institute emblem"></span><span class="identity-copy"><b class="brand-acronym">SINPS</b><span class="brand-fullname">SAMARPAN INSTITUTE OF NURSING<br>& PARAMEDICAL SCIENCES</span><span class="brand-rule"></span></span></a><button class="menu" id="menu" aria-label="Open navigation" aria-expanded="false">☰</button></div></div><div class="nav-band"><nav class="navlinks wrap" id="navlinks"><a href="#home">HOME</a><a href="#about">ABOUT</a><div class="nav-drop"><a href="#academics">NURSING <span>⌄</span></a><div class="drop-menu"><a href="#academics">MSC NURSING</a><a href="#academics">BSC NURSING</a><a href="#academics">POST BASIC BSC</a><a href="#academics">GNM</a><a href="#academics">ANM</a><a href="#academics">CLINICAL POSTING</a><a href="#admissions">ELIGIBILITY</a></div></div><a href="#academics">PARAMEDICAL</a><a href="#about">FACULTY</a><div class="nav-drop"><a href="#campus">FACILITIES <span>⌄</span></a><div class="drop-menu"><a href="#campus">LIBRARY</a><a href="#campus">LABORATORY</a><a href="#campus">CLASSROOMS</a><a href="#campus">AUDITORIUM</a><a href="#campus">COMPUTER LAB</a><a href="#campus">TRANSPORT</a><a href="#campus">CANTEEN</a><a href="#campus">EXTRA CURRICULAR</a><a href="#campus">HOSPITAL</a><a href="#campus">HOSTEL</a></div></div><a href="#studenthub">RULES</a><a href="#campus">NEWS & EVENTS</a><a href="#contact">CONTACT</a><a href="#studenthub">MORE</a><a class="directions-link" href="https://www.google.com/maps/search/?api=1&amp;query=Samarpan+Institute+of+Nursing+and+Paramedical+Sciences+Lucknow" target="_blank" rel="noopener">GET DIRECTIONS <span aria-hidden="true">↗</span></a></nav></div></header>
@@ -133,5 +140,8 @@ document.querySelectorAll('.filter').forEach(btn=>btn.addEventListener('click',(
 search.addEventListener('input',filterPrograms);
 document.querySelectorAll('.faq-q').forEach(btn=>btn.addEventListener('click',()=>{const item=btn.closest('.faq-item'),open=item.classList.toggle('open');btn.setAttribute('aria-expanded',String(open))}));
 document.getElementById('enquiry').addEventListener('submit',e=>{e.preventDefault();const f=new FormData(e.currentTarget);const subject=encodeURIComponent('Admission enquiry – '+f.get('course'));const body=encodeURIComponent('Name: '+f.get('name')+'\nPhone: '+f.get('phone')+'\nProgramme: '+f.get('course')+'\nQuestion: '+(f.get('message')||'Not specified'));location.href='mailto:admission@sinps.org.in?subject='+subject+'&body='+body});
+
+/* Elegant cursor-follow light; no custom cursor or click interference */
+(()=>{const light=document.getElementById('cursorSpotlight');if(!light||!window.matchMedia('(hover:hover) and (pointer:fine)').matches||window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;let frame=0;window.addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;if(frame)return;frame=requestAnimationFrame(()=>{light.style.left=e.clientX+'px';light.style.top=e.clientY+'px';document.body.classList.add('pointer-active');frame=0;});},{passive:true});window.addEventListener('pointerleave',()=>document.body.classList.remove('pointer-active'));window.addEventListener('blur',()=>document.body.classList.remove('pointer-active'));})();
 </script>
 </body></html>
