@@ -63,6 +63,13 @@ section{padding:100px 0;background-color:rgba(255,250,243,.68)}.sectiontop{displ
 .cursor-spotlight{position:fixed;left:0;top:0;width:340px;height:340px;border-radius:50%;pointer-events:none;z-index:4;opacity:0;transform:translate(-50%,-50%);background:radial-gradient(circle,rgba(229,164,82,.13) 0%,rgba(229,164,82,.055) 34%,transparent 70%);mix-blend-mode:screen;transition:opacity .25s ease;will-change:left,top}
 @media(hover:hover) and (pointer:fine){body.pointer-active .cursor-spotlight{opacity:1}}
 @media(hover:none),(prefers-reduced-motion:reduce){.cursor-spotlight{display:none}}
+
+/* More visible premium cursor ring + soft glow */
+.cursor-spotlight{width:34px!important;height:34px!important;border:1px solid rgba(255,218,157,.88)!important;background:rgba(231,173,94,.12)!important;box-shadow:0 0 0 5px rgba(231,173,94,.08),0 0 22px rgba(231,173,94,.28)!important;mix-blend-mode:normal!important;z-index:9999!important;transition:opacity .2s ease,transform .12s ease!important}
+.cursor-spotlight:after{content:"";position:absolute;left:50%;top:50%;width:5px;height:5px;transform:translate(-50%,-50%);border-radius:50%;background:#f4c477;box-shadow:0 0 10px #f4c477}
+body.pointer-active .cursor-spotlight{opacity:1}
+a:hover~.cursor-spotlight,button:hover~.cursor-spotlight{transform:translate(-50%,-50%) scale(1.25)}
+@media(hover:none),(prefers-reduced-motion:reduce){.cursor-spotlight{display:none!important}}
 </style>
 </head>
 <body>
