@@ -184,6 +184,24 @@ a:hover~.cursor-spotlight,button:hover~.cursor-spotlight{transform:translate(-50
   .floating-enquire{font-size:7px;padding:10px}
 }
 
+
+/* Character-led motion: warm, polished healthcare-student mascots */
+.hero-mascots{position:absolute;z-index:5;right:-22px;bottom:30px;width:190px;padding:7px 10px 12px;background:rgba(255,249,239,.96);border:1px solid rgba(214,164,98,.8);border-radius:15px;box-shadow:0 16px 42px rgba(43,24,12,.24);backdrop-filter:blur(12px);animation:mascotDrift 5.2s ease-in-out infinite}
+.mascot-art{display:block;width:100%;height:auto;overflow:visible}
+.mascot-person{transform-box:fill-box;transform-origin:center bottom;animation:mascotBob 3.8s ease-in-out infinite}
+.mascot-back{animation-delay:-1.3s}
+.mascot-front{animation-delay:-.2s}
+.mascot-caption{text-align:center;border-top:1px solid #ead9c3;padding-top:7px;color:#57321e}
+.mascot-caption b{display:block;font:700 10px var(--display);letter-spacing:.12em;text-transform:uppercase}
+.mascot-caption span{display:block;margin-top:3px;font:italic 12px var(--serif);color:#9b633b}
+.mascot-spark{position:absolute;right:13px;top:9px;color:#c88943;font-size:19px;animation:sparkTwinkle 2s ease-in-out infinite}
+@keyframes mascotDrift{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-9px) rotate(1deg)}}
+@keyframes mascotBob{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+@keyframes sparkTwinkle{0%,100%{opacity:.45;transform:scale(.8) rotate(0)}50%{opacity:1;transform:scale(1.2) rotate(18deg)}}
+@media(max-width:760px){.hero-mascots{right:-5px;bottom:12px;width:clamp(125px,36vw,165px);padding:5px 7px 9px;border-radius:12px}.mascot-caption b{font-size:8px}.mascot-caption span{font-size:10px}.mascot-spark{font-size:15px;right:9px;top:6px}}
+@media(max-width:420px){.hero-mascots{right:-2px;bottom:8px;width:126px}.mascot-caption{padding-top:5px}}
+@media(prefers-reduced-motion:reduce){.hero-mascots,.mascot-person,.mascot-spark{animation:none!important}}
+
 </style>
 </head>
 <body>
@@ -197,7 +215,41 @@ a:hover~.cursor-spotlight,button:hover~.cursor-spotlight{transform:translate(-50
 <div class="hero-copy"><div class="grade-badge">TOP GRADE A INSTITUTE</div><div class="eyebrow">Education · Skill · Service</div><h1>Preparing minds<br>for a life of <em>care.</em></h1><p>An institute for aspiring nursing and paramedical professionals — where academic learning, practical understanding and compassion come together.</p>
 <div class="hero-ctas"><a class="btn gold" href="#academics">EXPLORE ACADEMICS <span>↗</span></a><a class="btn outline" href="#about">DISCOVER THE INSTITUTE</a></div>
 <div class="hero-meta"><span>Established 2010</span><span>Lucknow, Uttar Pradesh</span><span>Institute profile · 0646</span></div></div>
-<div class="hero-visual"><div class="hero-photo"><img src="../Screenshot%202026-12-28%20233437.png" alt="Samarpan Institute campus"></div><div class="hero-frame"></div><div class="hero-label"><b>Learn with purpose.</b><span>Grow with responsibility.</span></div><div class="hero-index">SAMARPAN · LUCKNOW · INDIA</div></div>
+<div class="hero-visual"><div class="hero-photo"><img src="../Screenshot%202026-12-28%20233437.png" alt="Samarpan Institute campus"></div><div class="hero-frame"></div><div class="hero-label"><b>Learn with purpose.</b><span>Grow with responsibility.</span></div><div class="hero-index">SAMARPAN · LUCKNOW · INDIA</div>
+<div class="hero-mascots" aria-label="Illustrated nursing students">
+  <div class="mascot-spark">✦</div>
+  <svg class="mascot-art" viewBox="0 0 220 154" role="img" aria-label="Friendly cartoon illustrations of two healthcare students">
+    <g class="mascot-person mascot-back">
+      <ellipse cx="153" cy="143" rx="39" ry="7" fill="#482916" opacity=".13"/>
+      <path d="M119 139c1-28 8-47 29-49 23 2 31 21 32 49z" fill="#fffaf2" stroke="#b56b31" stroke-width="2"/>
+      <path d="M139 98l10 13 10-13" fill="none" stroke="#b56b31" stroke-width="2"/>
+      <path d="M147 111l2 28" stroke="#d49b5e" stroke-width="2"/>
+      <circle cx="148" cy="58" r="27" fill="#c98555"/>
+      <path d="M121 58c-2-25 14-38 30-34 17 2 27 17 23 37-7-3-12-11-14-18-9 10-22 15-39 15z" fill="#34251f"/>
+      <path d="M137 64q4 4 8 0m9 0q4 4 8 0" fill="none" stroke="#42271f" stroke-width="2" stroke-linecap="round"/>
+      <path d="M146 75q6 5 12 0" fill="none" stroke="#8c3f35" stroke-width="2" stroke-linecap="round"/>
+      <path d="M122 104l-12 20m56-20 12 17" stroke="#c98555" stroke-width="8" stroke-linecap="round"/>
+      <rect x="140" y="119" width="17" height="17" rx="3" fill="#fff" stroke="#b56b31"/>
+      <path d="M148.5 122v11m-5.5-5.5h11" stroke="#c26b36" stroke-width="2"/>
+    </g>
+    <g class="mascot-person mascot-front">
+      <ellipse cx="72" cy="143" rx="40" ry="7" fill="#482916" opacity=".14"/>
+      <path d="M34 141c1-30 12-48 37-49 26 1 38 19 39 49z" fill="#f5f0e7" stroke="#a95c2d" stroke-width="2"/>
+      <path d="M57 98l14 16 14-16" fill="none" stroke="#a95c2d" stroke-width="2"/>
+      <path d="M71 114v27" stroke="#d29a5e" stroke-width="2"/>
+      <circle cx="71" cy="58" r="28" fill="#d99a70"/>
+      <path d="M43 57c-3-23 10-38 29-38 20 0 31 16 27 39-9-1-17-7-21-16-8 9-20 14-35 15z" fill="#3a2924"/>
+      <path d="M60 62q4 4 8 0m10 0q4 4 8 0" fill="none" stroke="#42271f" stroke-width="2" stroke-linecap="round"/>
+      <path d="M66 74q6 6 12 0" fill="none" stroke="#8c3f35" stroke-width="2" stroke-linecap="round"/>
+      <path d="M47 103l-13 19m65-19 13 17" stroke="#d99a70" stroke-width="8" stroke-linecap="round"/>
+      <path d="M60 93h22l-3 9H63z" fill="#fff" stroke="#b56b31"/>
+      <path d="M71 94v7m-4-3.5h8" stroke="#c26b36" stroke-width="1.8"/>
+    </g>
+    <path d="M25 34l3 7 7 3-7 3-3 7-3-7-7-3 7-3z" fill="#d8a052"/>
+    <path d="M196 75l2 5 5 2-5 2-2 5-2-5-5-2 5-2z" fill="#d8a052"/>
+  </svg>
+  <div class="mascot-caption"><b>Future in care</b><span>Learn · Serve · Grow</span></div>
+</div></div>
 </div></section>
 <div class="trustbar"><div class="wrap trustgrid"><div class="trustitem"><b>2010</b><span>Year of establishment</span></div><div class="trustitem"><b>0646</b><span>UPSMF profile code</span></div><div class="trustitem"><b>Healthcare</b><span>Academic focus</span></div><div class="trustitem"><b>Lucknow</b><span>Uttar Pradesh, India</span></div></div></div>
 <section id="about"><div class="wrap intro-grid"><div class="intro-image reveal"><img src="../Screenshot%202026-12-28%20233420.png" alt="Dr. Ram Shringar Dubey, Founder and Chairman of Samarpan Group"><div class="image-caption"><small>Our philosophy</small><b>Knowledge with compassion.</b></div></div>
